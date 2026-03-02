@@ -1,0 +1,1 @@
+O RemédioJá tem como objetivo facilitar a busca, comparação e compra de medicamentos em farmácias próximas que realizem entrega, além de auxiliar o paciente no acompanhamento correto do tratamento por meio de uma agenda automática baseada na bula do medicamento e na condição informada pelo usuário.
