@@ -8,6 +8,20 @@ Descrição: O sistema deve permitir que o usuário busque medicamentos por nome
 
 Origem: HdU1, RdN6
 
+## Critério de Aceitação – Gherkin
+
+Funcionalidade: Busca de medicamento
+
+Cenário: Buscar medicamento por nome
+
+Dado que o usuário esteja na tela de busca
+
+Quando ele digitar "Dipirona"
+
+E clicar em pesquisar
+
+Então o sistema deve exibir uma lista de medicamentos relacionados
+
 ## Por que esse requisito existe?
 
 Porque a funcionalidade central do sistema é conectar o usuário ao medicamento desejado. Sem a busca, o aplicativo não cumpre seu objetivo principal de intermediar a compra.
